@@ -11,7 +11,7 @@
 #### Ahora trabajo para ⬇️
 
 ```bash
-    ✈️ Vueling.
+    🏦 Caixabank Group (ITNow / Experis).
     🤖🏋️ Además hago proyectos personales para seguir aprendiendo cada día!
 ```
 
